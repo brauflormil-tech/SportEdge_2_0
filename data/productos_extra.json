@@ -1,0 +1,12 @@
+[
+    {
+        "id": 7,
+        "nombre": "Playera México",
+        "precio": 1500,
+        "imagen": "assets\/img\/uploads\/producto_1783536224.jpg",
+        "categoria": "Jerseys",
+        "etiqueta": "Nuevo",
+        "stock": 6,
+        "descripcion": "Playera Adidas de la seleccion Mexicana"
+    }
+]

@@ -1,0 +1,1 @@
+CREATE DATABASE IF NOT EXISTS sportedge; USE sportedge; CREATE TABLE productos(id INT AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(100),precio DECIMAL(10,2),imagen VARCHAR(255),categoria VARCHAR(100),etiqueta VARCHAR(50),stock INT,descripcion TEXT);
